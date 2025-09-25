@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "X4+IKQXFtso=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\Desktop\\All\\ITLA\\BigData\\C#\\ETL\\ETL\\ETL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\npgsql\\5.0.18\\npgsql.5.0.18.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\4.6.0\\system.runtime.compilerservices.unsafe.4.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}
